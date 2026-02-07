@@ -5,22 +5,22 @@ const taskList = [
     {
         id: 1,
         text: 'Be Supreme leader',
-        checked: false
+        completed: false
     },
     {
         id: 2,
         text: 'Buy more toilet paper',
-        checked: false
+        completed: false
     },
     {
         id: 3,
         text: 'change the cat litter',
-        checked: false
+        completed: false
     },
     {
         id: 4,
         text: 'sleep early, long day tomorrow',
-        checked: false
+        completed: false
     },
 ];
 
